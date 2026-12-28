@@ -296,6 +296,7 @@ h3 {
 }
 
 .project-card {
+  position: relative;
   min-height: 470px;
   display: flex;
   flex-direction: column;
@@ -392,6 +393,29 @@ h3 {
   margin-top: auto;
   color: var(--cyan);
   font-weight: 800;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-top: auto;
+}
+
+/* Extend the live link across the card while keeping the repository link above it. */
+.project-live::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.project-repo {
+  position: relative;
+}
+
+.project-actions a:hover,
+.project-actions a:focus-visible {
+  text-decoration: underline;
 }
 
 .skills-section {
